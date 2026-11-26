@@ -1,0 +1,63 @@
+{
+  "model_id": "hybrid_anfis_pca16d_5signals",
+  "model_type": "PCA-16D + 5-signal ANFIS",
+  "evaluation": "repaired_test_ocr_existing_checkpoint",
+  "timestamp": "2026-10-17T03:39:07+00:00",
+  "checkpoint": "models/anfis_hybrid_binary_best.pt",
+  "checkpoint_epoch": 24,
+  "checkpoint_best_macro_f1": 0.7994505494505495,
+  "model_retrained": false,
+  "test_samples_binary": 148,
+  "feature_dimensions": {
+    "pca": 16,
+    "signals": 5,
+    "fuzzy_input": 9
+  },
+  "num_fuzzy_rules": 16,
+  "signal_names": [
+    "text_ocr_overlap",
+    "text_image_similarity",
+    "ocr_image_similarity",
+    "ocr_text_presence",
+    "linguistic_style_risk"
+  ],
+  "class_mapping": {
+    "real": 0,
+    "fake": 1
+  },
+  "accuracy": 0.8648648648648649,
+  "balanced_accuracy": 0.8079166666666666,
+  "macro_f1": 0.831319808525188,
+  "weighted_f1": 0.8577492468534184,
+  "real_precision": 0.8508771929824561,
+  "real_recall": 0.97,
+  "real_f1": 0.9065420560747663,
+  "real_support": 100,
+  "fake_precision": 0.9117647058823529,
+  "fake_recall": 0.6458333333333334,
+  "fake_f1": 0.7560975609756098,
+  "fake_support": 48,
+  "roc_auc_fake": 0.8825000000000001,
+  "average_precision_fake": 0.8519570458862585,
+  "matthews_corrcoef": 0.6853176655519528,
+  "cohen_kappa": 0.6663660955816051,
+  "log_loss": 0.380710829764282,
+  "brier_score_fake": 0.11120386007224327,
+  "confusion_matrix_real_fake": [
+    [
+      97,
+      3
+    ],
+    [
+      17,
+      31
+    ]
+  ],
+  "tn_real_correct": 97,
+  "fp_real_predicted_fake": 3,
+  "fn_fake_predicted_real": 17,
+  "tp_fake_correct": 31,
+  "threshold": 0.5,
+  "test_set_note": "Binary real/fake only; satire and partially true excluded. Test OCR features regenerated after cache defect discovery; test set inspected during debugging.",
+  "shap_status": "success"
+}

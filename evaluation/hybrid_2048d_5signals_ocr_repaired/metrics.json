@@ -1,0 +1,63 @@
+{
+  "model_id": "hybrid_anfis_2048d_5signals",
+  "model_type": "Hybrid neuro-fuzzy / Sugeno ANFIS",
+  "evaluation": "repaired_test_ocr_existing_checkpoint",
+  "timestamp": "2026-10-17T03:37:49+00:00",
+  "checkpoint": "models/anfis_hybrid_2048_binary_best.pt",
+  "checkpoint_epoch": 10,
+  "checkpoint_val_macro_f1": 0.8681417927297359,
+  "model_retrained": false,
+  "test_samples_binary": 148,
+  "feature_dimensions": {
+    "fused": 2048,
+    "latent": 16,
+    "signals": 5,
+    "fuzzy_input": 21
+  },
+  "signal_names": [
+    "text_ocr_overlap",
+    "text_image_similarity",
+    "ocr_image_similarity",
+    "ocr_text_presence",
+    "linguistic_style_risk"
+  ],
+  "class_mapping": {
+    "real": 0,
+    "fake": 1
+  },
+  "threshold": 0.5,
+  "accuracy": 0.8918918918918919,
+  "balanced_accuracy": 0.8495833333333334,
+  "macro_f1": 0.8688815060908084,
+  "weighted_f1": 0.8881805393433301,
+  "real_precision": 0.8818181818181818,
+  "real_recall": 0.97,
+  "real_f1": 0.9238095238095239,
+  "real_support": 100,
+  "fake_precision": 0.9210526315789473,
+  "fake_recall": 0.7291666666666666,
+  "fake_f1": 0.813953488372093,
+  "fake_support": 48,
+  "roc_auc_fake": 0.9033333333333333,
+  "average_precision_fake": 0.8785088087388686,
+  "matthews_corrcoef": 0.7492266081545863,
+  "cohen_kappa": 0.7392070484581498,
+  "log_loss": 0.5070913064687564,
+  "brier_score_fake": 0.10507601954587531,
+  "confusion_matrix_real_fake": [
+    [
+      97,
+      3
+    ],
+    [
+      13,
+      35
+    ]
+  ],
+  "tn_real_correct": 97,
+  "fp_real_predicted_fake": 3,
+  "fn_fake_predicted_real": 13,
+  "tp_fake_correct": 35,
+  "test_set_note": "Binary real/fake only; satire and partially true excluded. Test OCR features regenerated after cache defect discovery; test set was inspected during debugging.",
+  "shap_status": "success"
+}

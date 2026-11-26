@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-10-17T03:37:49+00:00",
+  "checkpoint": "models/anfis_hybrid_2048_binary_best.pt",
+  "scaler": "models/anfis_hybrid_2048_binary_scaler.npz",
+  "test_features": "features/test_features_ocr_rebuilt_candidate.pt",
+  "test_signals": "features/test_interpretable_signals.pt",
+  "device": "cuda",
+  "model_retrained": false,
+  "test_samples_all": 206,
+  "test_samples_binary": 148,
+  "excluded_nonbinary_samples": 58,
+  "class_mapping": {
+    "real": 0,
+    "fake": 1
+  },
+  "shap_status": "success",
+  "master_log_json": "evaluation/model_performance_log.json",
+  "master_log_csv": "evaluation/model_performance_log.csv"
+}

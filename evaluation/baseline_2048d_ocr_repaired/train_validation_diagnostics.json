@@ -1,0 +1,24 @@
+[
+  {
+    "split": "train",
+    "file": "features/train_features.pt",
+    "n_binary": 686,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "fake_recall": 1.0,
+    "roc_auc_fake": 1.0,
+    "purpose": "diagnostic only; not used for tuning"
+  },
+  {
+    "split": "validation",
+    "file": "features/validation_features.pt",
+    "n_binary": 146,
+    "accuracy": 0.8424657534246576,
+    "balanced_accuracy": 0.7944336986890178,
+    "macro_f1": 0.8091503267973856,
+    "fake_recall": 0.6595744680851063,
+    "roc_auc_fake": 0.8216204599183321,
+    "purpose": "diagnostic only; not used for tuning"
+  }
+]

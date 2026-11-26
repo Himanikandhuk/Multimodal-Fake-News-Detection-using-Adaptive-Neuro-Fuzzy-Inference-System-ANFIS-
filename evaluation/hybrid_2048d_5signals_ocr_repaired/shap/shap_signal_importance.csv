@@ -1,0 +1,6 @@
+feature_group,feature,mean_abs_shap,mean_signed_shap
+interpretable_signal,text_ocr_overlap,0.02377938156661933,-0.0005470982137471481
+interpretable_signal,text_image_similarity,0.0029201115298279883,-0.0010508008223504089
+interpretable_signal,ocr_image_similarity,0.002618634036013809,1.801290693409477e-05
+interpretable_signal,ocr_text_presence,0.0,0.0
+interpretable_signal,linguistic_style_risk,0.007056818552157622,-0.0038627628631954895

@@ -1,0 +1,19 @@
+{
+  "run_timestamp": "2026-10-17T03:35:44+00:00",
+  "model_path": "models/logistic_2048d_only_binary.joblib",
+  "test_features_path": "features/test_features_ocr_rebuilt_candidate.pt",
+  "test_cache_used": "test_features_ocr_rebuilt_candidate.pt",
+  "model_retrained": false,
+  "binary_classes": {
+    "real": 0,
+    "fake": 1
+  },
+  "test_rows_total": 206,
+  "test_rows_evaluated": 148,
+  "excluded_labels": {
+    "satire_or_partially_true": 58
+  },
+  "seed_for_sampling": 42,
+  "master_log_json": "evaluation/model_performance_log.json",
+  "master_log_csv": "evaluation/model_performance_log.csv"
+}

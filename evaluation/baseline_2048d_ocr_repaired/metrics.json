@@ -1,0 +1,104 @@
+{
+  "model_id": "logistic_regression_2048d",
+  "model_type": "Logistic Regression",
+  "evaluation": "repaired_test_ocr_existing_model",
+  "timestamp": "2026-10-17T03:35:44+00:00",
+  "test_samples_binary": 148,
+  "class_mapping": {
+    "real": 0,
+    "fake": 1
+  },
+  "feature_order": [
+    "text_768",
+    "image_512",
+    "ocr_768"
+  ],
+  "feature_dimensions": {
+    "text": 768,
+    "image": 512,
+    "ocr": 768,
+    "total": 2048
+  },
+  "accuracy": 0.8648648648648649,
+  "balanced_accuracy": 0.8295833333333333,
+  "macro_precision": 0.8553459119496856,
+  "macro_recall": 0.8295833333333333,
+  "macro_f1": 0.8403451995685005,
+  "weighted_f1": 0.862328347765241,
+  "real_precision": 0.8773584905660378,
+  "real_recall": 0.93,
+  "real_f1": 0.9029126213592233,
+  "real_support": 100,
+  "fake_precision": 0.8333333333333334,
+  "fake_recall": 0.7291666666666666,
+  "fake_f1": 0.7777777777777778,
+  "fake_support": 48,
+  "roc_auc_fake": 0.8754166666666666,
+  "average_precision_fake": 0.8496027403302149,
+  "matthews_corrcoef": 0.6844445635601192,
+  "cohen_kappa": 0.681309216192937,
+  "log_loss": 0.6476471776882791,
+  "brier_score_fake": 0.11641752873442131,
+  "confusion_matrix_labels_real_fake": [
+    [
+      93,
+      7
+    ],
+    [
+      13,
+      35
+    ]
+  ],
+  "tn_real_correct": 93,
+  "fp_real_predicted_fake": 7,
+  "fn_fake_predicted_real": 13,
+  "tp_fake_correct": 35,
+  "threshold": 0.5,
+  "test_set_note": "Test features were repaired after identifying constant OCR embeddings. The test set was inspected during debugging and is not an untouched benchmark. Satire and partially true samples excluded.",
+  "coefficient_importance_file": "modality_coefficient_importance.csv",
+  "shap_status": "success",
+  "shap_method": "LinearExplainer on standardized features; training background; positive-class logistic decision output",
+  "artifacts_directory": "evaluation/baseline_2048d_ocr_repaired",
+  "train_validation_diagnostics": [
+    {
+      "split": "train",
+      "file": "features/train_features.pt",
+      "n_binary": 686,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "fake_recall": 1.0,
+      "roc_auc_fake": 1.0,
+      "purpose": "diagnostic only; not used for tuning"
+    },
+    {
+      "split": "validation",
+      "file": "features/validation_features.pt",
+      "n_binary": 146,
+      "accuracy": 0.8424657534246576,
+      "balanced_accuracy": 0.7944336986890178,
+      "macro_f1": 0.8091503267973856,
+      "fake_recall": 0.6595744680851063,
+      "roc_auc_fake": 0.8216204599183321,
+      "purpose": "diagnostic only; not used for tuning"
+    }
+  ],
+  "completed_artifacts": [
+    "metrics.json",
+    "classification_report.json",
+    "classification_report.txt",
+    "test_predictions.csv",
+    "confusion_matrix.png",
+    "roc_curve.png",
+    "roc_curve_points.csv",
+    "precision_recall_curve.png",
+    "precision_recall_curve_points.csv",
+    "calibration_curve.png",
+    "probability_distribution.png",
+    "modality_coefficient_importance.csv",
+    "modality_coefficient_importance.png",
+    "top_50_embedding_coefficients.csv",
+    "train_validation_diagnostics.json",
+    "shap/"
+  ]
+}
